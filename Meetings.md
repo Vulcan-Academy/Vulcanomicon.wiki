@@ -9,6 +9,5 @@
      * Tentative yet contentious definition of __Empirical Totality__ and __Non-Empirical Totality__ as __Totality__ that is empirically describable.
      * Tentative definition of a __Pattern__ as an object composed of information.
      * Tentative definition of a __Force__ as a __Pattern__ that can perform __Actions__.
+     * Tentative definition of an 'Abstraction' and 'Observable'.
 * Decision that ontology may not be the easiest place to begin Vulcanomicon.
-
----
