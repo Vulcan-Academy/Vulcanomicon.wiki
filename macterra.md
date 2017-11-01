@@ -1,3 +1,8 @@
+# proposals
+
+1. The players of the game are the members of the Vulcan Academy (https://github.com/orgs/Vulcan-Academy/people)
+1. The role of Executive is filled by the owner of the [Vulcan Academy website](http://www.vulcan.life) repo (https://github.com/Vulcan-Academy/Vulcan-Academy.github.io)
+
 # resources
 
 * lesswrong
