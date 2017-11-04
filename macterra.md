@@ -23,7 +23,7 @@
 
 ## philosophy stack
 
-* metaphysics: modal realism/mathematical Platonist
+* metaphysics: [modal realism](https://en.wikipedia.org/wiki/Modal_realism)/[mathematical universe](https://en.wikipedia.org/wiki/Mathematical_universe_hypothesis)
 * epistemology: [pan-critical rationalism](http://www.maxmore.com/pcr.htm)/[skeptic](https://www.skeptic.com/)/[Bayesian](https://en.wikipedia.org/wiki/Bayesian_inference)/empiricist, probability is subjective
 * axiology (value theory): value is subjective
 * ethics: rational (enlightened kin-interest) consequentialism (not utilitarianism)
