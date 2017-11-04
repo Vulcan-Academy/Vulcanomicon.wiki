@@ -29,7 +29,7 @@
 * ethics: rational (enlightened kin-interest) consequentialism (not utilitarianism)
 * politics: anarcho-capitalism/anti-authoritarian/voluntaryism/abolitionist/market anarchism/axiocracy/pure anarchy
 * economics: Austrian school/free enterprise/capitalist
-* cultural/spiritual: atheist transhumanist Luciferian
+* cultural/spiritual: [atheist](https://infidels.org/) [transhumanist](https://en.wikipedia.org/wiki/Transhumanism) [Luciferian](http://www.churchofvirus.org/)
 * school: Stoicism
 
 
