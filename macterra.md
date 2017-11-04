@@ -23,5 +23,13 @@
 
 ## philosophy stack
 
-* 
+* metaphysics: modal realism/mathematical Platonist
+* epistemology: pan-critical rationalism/skeptic/Bayesian/empiricist, probability is subjective
+* axiology (value theory): value is subjective
+* ethics: rational (enlightened kin-interest) consequentialism (not utilitarianism)
+* politics: anarcho-capitalism/anti-authoritarian/voluntaryism/abolitionist/market anarchism/axiocracy/pure anarchy
+* economics: Austrian school/free enterprise/capitalist
+* cultural/spiritual: atheist transhumanist Luciferian
+* school: Stoicism
+
 
