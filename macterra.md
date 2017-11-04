@@ -28,7 +28,7 @@
 * axiology (value theory): value is subjective
 * ethics: rational (enlightened kin-interest) consequentialism (not utilitarianism)
 * politics: anarcho-capitalism/anti-authoritarian/voluntaryism/abolitionist/market anarchism/axiocracy/pure anarchy
-* economics: [Austrian school](https://en.wikipedia.org/wiki/Austrian_School)/free enterprise/capitalist
+* economics: [Austrian school](https://en.wikipedia.org/wiki/Austrian_School)/free enterprise/capitalist/[public choice](https://en.wikipedia.org/wiki/Public_choice)
 * cultural/spiritual: [atheist](https://infidels.org/) [transhumanist](https://en.wikipedia.org/wiki/Transhumanism) [Luciferian](http://www.churchofvirus.org/)
 * school: [Stoicism](https://en.wikipedia.org/wiki/Modern_Stoicism)
 
