@@ -1,4 +1,4 @@
-# Tuesday, Oct 31
+# Tuesday, Oct 31 2017
 
 ## Discussion
 
