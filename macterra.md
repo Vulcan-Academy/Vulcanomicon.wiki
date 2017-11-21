@@ -26,6 +26,8 @@
 * rights, politics
 * https://en.wikipedia.org/wiki/Intentional_stance#Dennett.27s_three_levels
 
+# topics
+
 ## philosophy stack
 
 * metaphysics: [modal realism](https://en.wikipedia.org/wiki/Modal_realism)/[mathematical universe](https://en.wikipedia.org/wiki/Mathematical_universe_hypothesis)
@@ -37,10 +39,7 @@
 * cultural/spiritual: [atheist](https://infidels.org/) [transhumanist](https://en.wikipedia.org/wiki/Transhumanism) [Luciferian](http://www.churchofvirus.org/)
 * school: [Stoicism](https://en.wikipedia.org/wiki/Modern_Stoicism)
 
-# topics
-
 ## game theory
-
 
 game : context that involves one or more agents (players) making choices (decisions, moves) in order to pursue goals (preferred game states)
 
