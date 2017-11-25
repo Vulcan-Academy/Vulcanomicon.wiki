@@ -28,6 +28,16 @@
 
 # topics
 
+## principles
+
+* Logic is the ultimate arbiter of all disagreements
+* All knowledge stems from logical inference
+* pan-critical rationalism, fundamentalist fallibilism
+* be Stoic
+* first do no harm, then compensate for harm done, then create value
+* coercion is only justified when defending individual rights; violence is only justified when coercion fails
+
+
 ## philosophy stack
 
 * metaphysics: [modal realism](https://en.wikipedia.org/wiki/Modal_realism)/[mathematical universe](https://en.wikipedia.org/wiki/Mathematical_universe_hypothesis)
