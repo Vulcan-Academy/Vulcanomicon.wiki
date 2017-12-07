@@ -1,4 +1,3 @@
-# The Vulcan Library
 ## a place to share your vulcanesque books with other members
 
 ### Cecily
